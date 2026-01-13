@@ -10,10 +10,6 @@ library(scales)
 library(ggpubr)
 library(tidyr)
 
-#setwd("/Users/aliciasmith/Library/CloudStorage/OneDrive-SharedLibraries-TheUniversityofMelbourne/Caitlin\ Hitchcock\ -\ Melbourne\ Mechanisms\ of\ Mental\ Health/Projects/Left\ Write\ Hook/Mens\ Pilot\ 2025/Data")
-
-setwd('/Users/alicismith/Library/CloudStorage/OneDrive-SharedLibraries-TheUniversityofMelbourne/Caitlin Hitchcock - Melbourne Mechanisms of Mental Health/Projects/Left Write Hook/Mens Pilot 2025/Data')
-
 dataset_pre <- read_csv("LWH_Mens_Pilot_T1_Data.csv", show_col_types = F)
 dataset_post <- read_csv("LWH_Mens_Pilot_T2_Data.csv", show_col_types = F)
 
